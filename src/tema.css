@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-md: 769px;
+  --breakpoint-lg: 993px;
+
+  --font-titulo: 'Playfair Display', serif;
+  --font-texto: 'Inter', sans-serif;
+
+  --color-ouro: #d4af37;
+  --color-ouro-escuro: #bca37f;
+  --color-noite: #0b1120;
+  --color-noite-clara: #1e293b;
+  --color-texto: #334155;
+  --color-suave: #64748b;
+  --color-nevoa: #cbd5e1;
+  --color-papel: #f8fafc;
+
+  --shadow-leve: 0 10px 30px rgb(0 0 0 / 0.05);
+
+  --animate-surgir: surgir 1s ease-out;
+
+  @keyframes surgir {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
+  body {
+    @apply overflow-x-hidden bg-papel font-texto leading-[1.6] text-texto;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-titulo font-bold text-noite;
+  }
+
+  ::placeholder {
+    color: #757575;
+  }
+}
